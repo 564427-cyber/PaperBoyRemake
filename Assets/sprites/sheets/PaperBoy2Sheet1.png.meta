@@ -1,0 +1,3302 @@
+fileFormatVersion: 2
+guid: e8434d26a6d53f74db3de47d63c63233
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6143331017837103420
+    second: PaperBoy2Sheet1_0
+  - first:
+      213: -5483143974349188450
+    second: PaperBoy2Sheet1_1
+  - first:
+      213: 816896784589723382
+    second: PaperBoy2Sheet1_2
+  - first:
+      213: -4081614720570210953
+    second: PaperBoy2Sheet1_3
+  - first:
+      213: 7453606879508924876
+    second: PaperBoy2Sheet1_4
+  - first:
+      213: -258590959229721089
+    second: PaperBoy2Sheet1_5
+  - first:
+      213: -6159818919135782223
+    second: PaperBoy2Sheet1_6
+  - first:
+      213: -87293449571093802
+    second: PaperBoy2Sheet1_7
+  - first:
+      213: -1741906894008861
+    second: PaperBoy2Sheet1_8
+  - first:
+      213: 3783972256414338094
+    second: PaperBoy2Sheet1_9
+  - first:
+      213: -3822382090661476956
+    second: PaperBoy2Sheet1_10
+  - first:
+      213: -8844373756819235130
+    second: PaperBoy2Sheet1_11
+  - first:
+      213: 6179476999116849403
+    second: PaperBoy2Sheet1_12
+  - first:
+      213: -3931195238518831292
+    second: PaperBoy2Sheet1_13
+  - first:
+      213: -408339197141787815
+    second: PaperBoy2Sheet1_14
+  - first:
+      213: 7850944207802495618
+    second: PaperBoy2Sheet1_15
+  - first:
+      213: -1492425681617615839
+    second: PaperBoy2Sheet1_16
+  - first:
+      213: 2063962070383265325
+    second: PaperBoy2Sheet1_17
+  - first:
+      213: 8437609853847492241
+    second: PaperBoy2Sheet1_18
+  - first:
+      213: 1593642532670573150
+    second: PaperBoy2Sheet1_19
+  - first:
+      213: -4828747844591100759
+    second: PaperBoy2Sheet1_20
+  - first:
+      213: 2665771916963840555
+    second: PaperBoy2Sheet1_21
+  - first:
+      213: 8394528337464115509
+    second: PaperBoy2Sheet1_22
+  - first:
+      213: 4685676025702294447
+    second: PaperBoy2Sheet1_23
+  - first:
+      213: 7493822153967130784
+    second: PaperBoy2Sheet1_24
+  - first:
+      213: -8777099240192660869
+    second: PaperBoy2Sheet1_25
+  - first:
+      213: 7676676328171476042
+    second: PaperBoy2Sheet1_26
+  - first:
+      213: -405345279557633975
+    second: PaperBoy2Sheet1_27
+  - first:
+      213: -4061800587569443205
+    second: PaperBoy2Sheet1_28
+  - first:
+      213: -6530386223011625449
+    second: PaperBoy2Sheet1_29
+  - first:
+      213: -1398157075684144561
+    second: PaperBoy2Sheet1_30
+  - first:
+      213: 1901366818806810725
+    second: PaperBoy2Sheet1_31
+  - first:
+      213: -6082666796551931057
+    second: PaperBoy2Sheet1_32
+  - first:
+      213: 7330652219584705705
+    second: PaperBoy2Sheet1_33
+  - first:
+      213: 3512207122592040121
+    second: PaperBoy2Sheet1_34
+  - first:
+      213: -9140416615653691940
+    second: PaperBoy2Sheet1_35
+  - first:
+      213: 7940495065247015506
+    second: PaperBoy2Sheet1_36
+  - first:
+      213: 5130486794591468375
+    second: PaperBoy2Sheet1_37
+  - first:
+      213: 5285251521646605177
+    second: PaperBoy2Sheet1_38
+  - first:
+      213: 3250455670335233707
+    second: PaperBoy2Sheet1_39
+  - first:
+      213: 7020758407044016120
+    second: PaperBoy2Sheet1_40
+  - first:
+      213: 9002827185491390256
+    second: PaperBoy2Sheet1_41
+  - first:
+      213: -8993976547791652630
+    second: PaperBoy2Sheet1_42
+  - first:
+      213: 2397177505068257827
+    second: PaperBoy2Sheet1_43
+  - first:
+      213: 6561723786266914047
+    second: PaperBoy2Sheet1_44
+  - first:
+      213: -6764781389128722476
+    second: PaperBoy2Sheet1_45
+  - first:
+      213: -2678697962214113309
+    second: PaperBoy2Sheet1_46
+  - first:
+      213: -6289782057417548258
+    second: PaperBoy2Sheet1_47
+  - first:
+      213: -8887116158536008628
+    second: PaperBoy2Sheet1_48
+  - first:
+      213: 8269605687350284210
+    second: PaperBoy2Sheet1_49
+  - first:
+      213: 2865454733906111169
+    second: PaperBoy2Sheet1_50
+  - first:
+      213: -4664952998854672269
+    second: PaperBoy2Sheet1_51
+  - first:
+      213: -6910085162648071373
+    second: PaperBoy2Sheet1_52
+  - first:
+      213: -421064989623443410
+    second: PaperBoy2Sheet1_53
+  - first:
+      213: -7435612318207750122
+    second: PaperBoy2Sheet1_54
+  - first:
+      213: 2275529328286640105
+    second: PaperBoy2Sheet1_55
+  - first:
+      213: -1277744405833578876
+    second: PaperBoy2Sheet1_56
+  - first:
+      213: -7434648871456503221
+    second: PaperBoy2Sheet1_57
+  - first:
+      213: 2986340710348142566
+    second: PaperBoy2Sheet1_58
+  - first:
+      213: -6714315595842528137
+    second: PaperBoy2Sheet1_59
+  - first:
+      213: 7456455605287082427
+    second: PaperBoy2Sheet1_60
+  - first:
+      213: 5419084046924698215
+    second: PaperBoy2Sheet1_61
+  - first:
+      213: -6275948812622693609
+    second: PaperBoy2Sheet1_62
+  - first:
+      213: -5876705561097043477
+    second: PaperBoy2Sheet1_63
+  - first:
+      213: -180614351127808918
+    second: PaperBoy2Sheet1_64
+  - first:
+      213: -1888511260779626525
+    second: PaperBoy2Sheet1_65
+  - first:
+      213: -237689301727213808
+    second: PaperBoy2Sheet1_66
+  - first:
+      213: -2013928099338380307
+    second: PaperBoy2Sheet1_67
+  - first:
+      213: -3416911540801785943
+    second: PaperBoy2Sheet1_68
+  - first:
+      213: 3939012676517449603
+    second: PaperBoy2Sheet1_69
+  - first:
+      213: -496223281713047264
+    second: PaperBoy2Sheet1_70
+  - first:
+      213: 7184880701503436611
+    second: PaperBoy2Sheet1_71
+  - first:
+      213: -6895041990317872657
+    second: PaperBoy2Sheet1_72
+  - first:
+      213: 7434043736812003754
+    second: PaperBoy2Sheet1_73
+  - first:
+      213: -5536899872976832490
+    second: PaperBoy2Sheet1_74
+  - first:
+      213: -7974246632140534070
+    second: PaperBoy2Sheet1_75
+  - first:
+      213: -5538177153714731128
+    second: PaperBoy2Sheet1_76
+  - first:
+      213: -892846056866322190
+    second: PaperBoy2Sheet1_77
+  - first:
+      213: -443012021904103481
+    second: PaperBoy2Sheet1_78
+  - first:
+      213: 4336674672527035737
+    second: PaperBoy2Sheet1_79
+  - first:
+      213: -6085393845110750972
+    second: PaperBoy2Sheet1_80
+  - first:
+      213: -4642379050797986294
+    second: PaperBoy2Sheet1_81
+  - first:
+      213: 7756605350461834145
+    second: PaperBoy2Sheet1_82
+  - first:
+      213: 6383108294692517009
+    second: PaperBoy2Sheet1_83
+  - first:
+      213: 5613659979212928884
+    second: PaperBoy2Sheet1_84
+  - first:
+      213: 2271630547328437360
+    second: PaperBoy2Sheet1_85
+  - first:
+      213: 1308822434637936750
+    second: PaperBoy2Sheet1_86
+  - first:
+      213: -3067927518526213739
+    second: PaperBoy2Sheet1_87
+  - first:
+      213: 9027676932708022047
+    second: PaperBoy2Sheet1_88
+  - first:
+      213: -5756739498325222224
+    second: PaperBoy2Sheet1_89
+  - first:
+      213: -7818380819477178682
+    second: PaperBoy2Sheet1_90
+  - first:
+      213: 2550315078528263214
+    second: PaperBoy2Sheet1_91
+  - first:
+      213: 7074002475187276426
+    second: PaperBoy2Sheet1_92
+  - first:
+      213: -5151016144206061606
+    second: PaperBoy2Sheet1_93
+  - first:
+      213: 6932956154004262321
+    second: PaperBoy2Sheet1_94
+  - first:
+      213: -7661167376560642792
+    second: PaperBoy2Sheet1_95
+  - first:
+      213: 9220196366533633280
+    second: PaperBoy2Sheet1_96
+  - first:
+      213: 5922444898063355089
+    second: PaperBoy2Sheet1_97
+  - first:
+      213: 4851985145057739989
+    second: PaperBoy2Sheet1_98
+  - first:
+      213: 3303326042222007670
+    second: PaperBoy2Sheet1_99
+  - first:
+      213: -3102500846448723400
+    second: PaperBoy2Sheet1_100
+  - first:
+      213: -3760598619120391882
+    second: PaperBoy2Sheet1_101
+  - first:
+      213: -5178797389404021137
+    second: PaperBoy2Sheet1_102
+  - first:
+      213: -5658004033642512518
+    second: PaperBoy2Sheet1_103
+  - first:
+      213: -6242972158197430884
+    second: PaperBoy2Sheet1_104
+  - first:
+      213: 867170510937668724
+    second: PaperBoy2Sheet1_105
+  - first:
+      213: -1577977676600528429
+    second: PaperBoy2Sheet1_106
+  - first:
+      213: -7512631662015424882
+    second: PaperBoy2Sheet1_107
+  - first:
+      213: -6869386349936308399
+    second: PaperBoy2Sheet1_108
+  - first:
+      213: 756691492121551185
+    second: PaperBoy2Sheet1_109
+  - first:
+      213: -9185781911514829548
+    second: PaperBoy2Sheet1_110
+  - first:
+      213: 4588477628127862641
+    second: PaperBoy2Sheet1_111
+  - first:
+      213: 7488956450601557587
+    second: PaperBoy2Sheet1_112
+  - first:
+      213: 8279136719730278905
+    second: PaperBoy2Sheet1_113
+  - first:
+      213: 8596426379734640207
+    second: PaperBoy2Sheet1_114
+  - first:
+      213: -4649543633534036927
+    second: PaperBoy2Sheet1_115
+  - first:
+      213: 3720145157179788736
+    second: PaperBoy2Sheet1_116
+  - first:
+      213: 9198449457113424947
+    second: PaperBoy2Sheet1_117
+  - first:
+      213: -4792736631250425948
+    second: PaperBoy2Sheet1_118
+  - first:
+      213: -6766753097314565739
+    second: PaperBoy2Sheet1_119
+  - first:
+      213: 6456283181653319122
+    second: PaperBoy2Sheet1_120
+  - first:
+      213: -4016291728808013517
+    second: PaperBoy2Sheet1_121
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_0
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 651
+        width: 20
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c63e20fcf08ebaa0800000000000000
+      internalID: -6143331017837103420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_1
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 651
+        width: 20
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e92d7943b95f7e3b0800000000000000
+      internalID: -5483143974349188450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_2
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 651
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f611a72c43365b00800000000000000
+      internalID: 816896784589723382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_3
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 651
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 775486679013b57c0800000000000000
+      internalID: -4081614720570210953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_4
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 651
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc9898c47f7807760800000000000000
+      internalID: 7453606879508924876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_5
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 651
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff52cf484ec496cf0800000000000000
+      internalID: -258590959229721089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_6
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 651
+        width: 20
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba5e24445de38aa0800000000000000
+      internalID: -6159818919135782223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_7
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 651
+        width: 20
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d2b813f11fd9cef0800000000000000
+      internalID: -87293449571093802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_8
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 609
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3edc952bebfc9fff0800000000000000
+      internalID: -1741906894008861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_9
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 609
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2c828708be538430800000000000000
+      internalID: 3783972256414338094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_10
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 609
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a5ce4a8dbb24fac0800000000000000
+      internalID: -3822382090661476956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_11
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 609
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ce900c7de8724580800000000000000
+      internalID: -8844373756819235130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_12
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 609
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf08e062799e1c550800000000000000
+      internalID: 6179476999116849403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_13
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 609
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 447c06942c69179c0800000000000000
+      internalID: -3931195238518831292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_14
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 609
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95bde76e9a9455af0800000000000000
+      internalID: -408339197141787815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_15
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 609
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2827a71392824fc60800000000000000
+      internalID: 7850944207802495618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_16
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 566
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1240381ffb6d94be0800000000000000
+      internalID: -1492425681617615839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_17
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 566
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d260313519aa4ac10800000000000000
+      internalID: 2063962070383265325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_18
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 566
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1965aeb2579681570800000000000000
+      internalID: 8437609853847492241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_19
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 566
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a88c2a071cd1610800000000000000
+      internalID: 1593642532670573150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_20
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 566
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9acd63d4b67dcfcb0800000000000000
+      internalID: -4828747844591100759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_21
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 566
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2287d24f69bef420800000000000000
+      internalID: 2665771916963840555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_22
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 566
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 531cf7bfb0b5f7470800000000000000
+      internalID: 8394528337464115509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_23
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 566
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa3ac84058dd60140800000000000000
+      internalID: 4685676025702294447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_24
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 566
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a8d9298b876ff760800000000000000
+      internalID: 7493822153967130784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_25
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 523
+        width: 22
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7a27fd7eba713680800000000000000
+      internalID: -8777099240192660869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_26
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 523
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a449f4c9278098a60800000000000000
+      internalID: 7676676328171476042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_27
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 523
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 948f598ad9cef5af0800000000000000
+      internalID: -405345279557633975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_28
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 523
+        width: 22
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7e437dc2e591a7c0800000000000000
+      internalID: -4061800587569443205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_29
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 523
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 716894364586f55a0800000000000000
+      internalID: -6530386223011625449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_30
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 523
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ac5a32c8fb89ce0800000000000000
+      internalID: -1398157075684144561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_31
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 523
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 568c1be3c03036a10800000000000000
+      internalID: 1901366818806810725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_32
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 523
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b7570a6c6069ba0800000000000000
+      internalID: -6082666796551931057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_33
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 481
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a47640ba55bbb560800000000000000
+      internalID: 7330652219584705705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_34
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 481
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b402bff4cdddb030800000000000000
+      internalID: 3512207122592040121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_35
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 481
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd22ec1487b62180800000000000000
+      internalID: -9140416615653691940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_36
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 481
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2526ac8f03e423e60800000000000000
+      internalID: 7940495065247015506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_37
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 481
+        width: 22
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75bf474ae86233740800000000000000
+      internalID: 5130486794591468375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_38
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 481
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 973b658a14cf85940800000000000000
+      internalID: 5285251521646605177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_39
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 481
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae5c74e530fb1d20800000000000000
+      internalID: 3250455670335233707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_40
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 481
+        width: 22
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f722b9d29ebe6160800000000000000
+      internalID: 7020758407044016120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_41
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 437
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03fa17d40a770fc70800000000000000
+      internalID: 9002827185491390256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_42
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 437
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae83fae5bf9fe2380800000000000000
+      internalID: -8993976547791652630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_43
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 437
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32296257d3c744120800000000000000
+      internalID: 2397177505068257827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_44
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 437
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffcaba2a40def0b50800000000000000
+      internalID: 6561723786266914047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_45
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 437
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d71fcdfa2bae12a0800000000000000
+      internalID: -6764781389128722476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_46
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 437
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ef3aad456a53dad0800000000000000
+      internalID: -2678697962214113309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_47
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 437
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1e50012b8436b8a0800000000000000
+      internalID: -6289782057417548258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_48
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 437
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4cb3d490fe9aa480800000000000000
+      internalID: -8887116158536008628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_49
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 394
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf4013fe8a83c270800000000000000
+      internalID: 8269605687350284210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_50
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 394
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca6f6e06e324c720800000000000000
+      internalID: 2865454733906111169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_51
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 394
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 370cf59a6f1c24fb0800000000000000
+      internalID: -4664952998854672269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_52
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 394
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3331aa0e7227a10a0800000000000000
+      internalID: -6910085162648071373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_53
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 394
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2024227f93182af0800000000000000
+      internalID: -421064989623443410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_54
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 394
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61055bdfdf56fc890800000000000000
+      internalID: -7435612318207750122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_55
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 394
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e722882edd449f10800000000000000
+      internalID: 2275529328286640105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_56
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 394
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4860c809b3a844ee0800000000000000
+      internalID: -1277744405833578876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_57
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 353
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a831bed32d2d890800000000000000
+      internalID: -7434648871456503221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_58
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 353
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e7b692cd0d917920800000000000000
+      internalID: 2986340710348142566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_59
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 353
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77cd0ff1a85f1d2a0800000000000000
+      internalID: -6714315595842528137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_60
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 353
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb95b94fdd6aa7760800000000000000
+      internalID: 7456455605287082427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_61
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 306
+        width: 20
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 762dee8aa34743b40800000000000000
+      internalID: 5419084046924698215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_62
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 306
+        width: 20
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71bf61b6ec957e8a0800000000000000
+      internalID: -6275948812622693609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_63
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 306
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be18f35ad6fb17ea0800000000000000
+      internalID: -5876705561097043477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_64
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 306
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6470bf54345e7df0800000000000000
+      internalID: -180614351127808918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_65
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 306
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3efb7ea9309aac5e0800000000000000
+      internalID: -1888511260779626525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_66
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 306
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01783a3e6de83bcf0800000000000000
+      internalID: -237689301727213808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_67
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 306
+        width: 20
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deb12cb50171d04e0800000000000000
+      internalID: -2013928099338380307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_68
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 306
+        width: 20
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9afa395ae01b490d0800000000000000
+      internalID: -3416911540801785943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_69
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 264
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38f4595d82f2aa630800000000000000
+      internalID: 3939012676517449603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_70
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 264
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 029173ced8f0d19f0800000000000000
+      internalID: -496223281713047264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_71
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 264
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 347fbae4ee2d5b360800000000000000
+      internalID: 7184880701503436611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_72
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 264
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe963bf57d3ef40a0800000000000000
+      internalID: -6895041990317872657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_73
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 264
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa1a56134670b2760800000000000000
+      internalID: 7434043736812003754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_74
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 264
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6187f4ab6eaf823b0800000000000000
+      internalID: -5536899872976832490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_75
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 264
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace88ebffe8c55190800000000000000
+      internalID: -7974246632140534070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_76
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 264
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88746a1a8317423b0800000000000000
+      internalID: -5538177153714731128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_77
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 222
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8ef55ed39fb93f0800000000000000
+      internalID: -892846056866322190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_78
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 222
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c7ad2bc9ea1ad9f0800000000000000
+      internalID: -443012021904103481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_79
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 222
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95d486253a6fe2c30800000000000000
+      internalID: 4336674672527035737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_80
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 222
+        width: 17
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40143d72a865c8ba0800000000000000
+      internalID: -6085393845110750972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_81
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 222
+        width: 17
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0e887489d4f29fb0800000000000000
+      internalID: -4642379050797986294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_82
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 222
+        width: 17
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a30c21587ff4ab60800000000000000
+      internalID: 7756605350461834145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_83
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 222
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1943ff3cc2b559850800000000000000
+      internalID: 6383108294692517009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_84
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 222
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47730d6320ab7ed40800000000000000
+      internalID: 5613659979212928884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_85
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 221
+        width: 21
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07c007a72f3768f10800000000000000
+      internalID: 2271630547328437360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_86
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 178
+        width: 22
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e68f7a2e11fd92210800000000000000
+      internalID: 1308822434637936750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_87
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 178
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 591799d2d288c65d0800000000000000
+      internalID: -3067927518526213739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_88
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 178
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f17bc01f650c84d70800000000000000
+      internalID: 9027676932708022047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_89
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 178
+        width: 22
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bc5dd14de3fb10b0800000000000000
+      internalID: -5756739498325222224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_90
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 178
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c6d55871188f7390800000000000000
+      internalID: -7818380819477178682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_91
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 178
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e24eff04d0a846320800000000000000
+      internalID: 2550315078528263214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_92
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 178
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8a85c185c7eb2260800000000000000
+      internalID: 7074002475187276426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_93
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 178
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adf9b4cab1ae388b0800000000000000
+      internalID: -5151016144206061606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_94
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 136
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd48c2c3eec63060800000000000000
+      internalID: 6932956154004262321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_95
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 136
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 815aa439cd01ea590800000000000000
+      internalID: -7661167376560642792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_96
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 136
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005a592aeb7b4ff70800000000000000
+      internalID: 9220196366533633280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_97
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 136
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc04ee9140c03250800000000000000
+      internalID: 5922444898063355089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_98
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 136
+        width: 22
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d483a258c6b55340800000000000000
+      internalID: 4851985145057739989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_99
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 136
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67590fb9885c7dd20800000000000000
+      internalID: 3303326042222007670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_100
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 136
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83a331cfae3b1f4d0800000000000000
+      internalID: -3102500846448723400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_101
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 136
+        width: 22
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 639218cfa7bafcbc0800000000000000
+      internalID: -3760598619120391882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_102
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 92
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e5ad876373128b0800000000000000
+      internalID: -5178797389404021137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_103
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 92
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7fb20d0f4bba71b0800000000000000
+      internalID: -5658004033642512518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_104
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 92
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c950df716e18c59a0800000000000000
+      internalID: -6242972158197430884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_105
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 92
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47c32283cfec80c00800000000000000
+      internalID: 867170510937668724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_106
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 92
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d1bab2e9a5e91ae0800000000000000
+      internalID: -1577977676600528429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_107
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 92
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e86d7399e45cdb790800000000000000
+      internalID: -7512631662015424882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_108
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 92
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f0123a2890ba0a0800000000000000
+      internalID: -6869386349936308399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_109
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 92
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 151277827ee408a00800000000000000
+      internalID: 756691492121551185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_110
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 49
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41d23f3150c858080800000000000000
+      internalID: -9185781911514829548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_111
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 49
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17f536c871c8daf30800000000000000
+      internalID: 4588477628127862641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_112
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 49
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ed970b63e1ee760800000000000000
+      internalID: 7488956450601557587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_113
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 49
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f18a6a5bf665e270800000000000000
+      internalID: 8279136719730278905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_114
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 49
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4661ed1f34ac4770800000000000000
+      internalID: 8596426379734640207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_115
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 49
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 144568b13b0897fb0800000000000000
+      internalID: -4649543633534036927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_116
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 49
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cd479e6f4c90a330800000000000000
+      internalID: 3720145157179788736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_117
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 49
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33461a7bb0577af70800000000000000
+      internalID: 9198449457113424947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_118
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 8
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a7e0584d67cc7db0800000000000000
+      internalID: -4792736631250425948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_119
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 8
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5918ac7e8e9a712a0800000000000000
+      internalID: -6766753097314565739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_120
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 8
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dd56cbc853599950800000000000000
+      internalID: 6456283181653319122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PaperBoy2Sheet1_121
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 8
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3311f0ea3f34348c0800000000000000
+      internalID: -4016291728808013517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PaperBoy2Sheet1_0: -6143331017837103420
+      PaperBoy2Sheet1_1: -5483143974349188450
+      PaperBoy2Sheet1_10: -3822382090661476956
+      PaperBoy2Sheet1_100: -3102500846448723400
+      PaperBoy2Sheet1_101: -3760598619120391882
+      PaperBoy2Sheet1_102: -5178797389404021137
+      PaperBoy2Sheet1_103: -5658004033642512518
+      PaperBoy2Sheet1_104: -6242972158197430884
+      PaperBoy2Sheet1_105: 867170510937668724
+      PaperBoy2Sheet1_106: -1577977676600528429
+      PaperBoy2Sheet1_107: -7512631662015424882
+      PaperBoy2Sheet1_108: -6869386349936308399
+      PaperBoy2Sheet1_109: 756691492121551185
+      PaperBoy2Sheet1_11: -8844373756819235130
+      PaperBoy2Sheet1_110: -9185781911514829548
+      PaperBoy2Sheet1_111: 4588477628127862641
+      PaperBoy2Sheet1_112: 7488956450601557587
+      PaperBoy2Sheet1_113: 8279136719730278905
+      PaperBoy2Sheet1_114: 8596426379734640207
+      PaperBoy2Sheet1_115: -4649543633534036927
+      PaperBoy2Sheet1_116: 3720145157179788736
+      PaperBoy2Sheet1_117: 9198449457113424947
+      PaperBoy2Sheet1_118: -4792736631250425948
+      PaperBoy2Sheet1_119: -6766753097314565739
+      PaperBoy2Sheet1_12: 6179476999116849403
+      PaperBoy2Sheet1_120: 6456283181653319122
+      PaperBoy2Sheet1_121: -4016291728808013517
+      PaperBoy2Sheet1_13: -3931195238518831292
+      PaperBoy2Sheet1_14: -408339197141787815
+      PaperBoy2Sheet1_15: 7850944207802495618
+      PaperBoy2Sheet1_16: -1492425681617615839
+      PaperBoy2Sheet1_17: 2063962070383265325
+      PaperBoy2Sheet1_18: 8437609853847492241
+      PaperBoy2Sheet1_19: 1593642532670573150
+      PaperBoy2Sheet1_2: 816896784589723382
+      PaperBoy2Sheet1_20: -4828747844591100759
+      PaperBoy2Sheet1_21: 2665771916963840555
+      PaperBoy2Sheet1_22: 8394528337464115509
+      PaperBoy2Sheet1_23: 4685676025702294447
+      PaperBoy2Sheet1_24: 7493822153967130784
+      PaperBoy2Sheet1_25: -8777099240192660869
+      PaperBoy2Sheet1_26: 7676676328171476042
+      PaperBoy2Sheet1_27: -405345279557633975
+      PaperBoy2Sheet1_28: -4061800587569443205
+      PaperBoy2Sheet1_29: -6530386223011625449
+      PaperBoy2Sheet1_3: -4081614720570210953
+      PaperBoy2Sheet1_30: -1398157075684144561
+      PaperBoy2Sheet1_31: 1901366818806810725
+      PaperBoy2Sheet1_32: -6082666796551931057
+      PaperBoy2Sheet1_33: 7330652219584705705
+      PaperBoy2Sheet1_34: 3512207122592040121
+      PaperBoy2Sheet1_35: -9140416615653691940
+      PaperBoy2Sheet1_36: 7940495065247015506
+      PaperBoy2Sheet1_37: 5130486794591468375
+      PaperBoy2Sheet1_38: 5285251521646605177
+      PaperBoy2Sheet1_39: 3250455670335233707
+      PaperBoy2Sheet1_4: 7453606879508924876
+      PaperBoy2Sheet1_40: 7020758407044016120
+      PaperBoy2Sheet1_41: 9002827185491390256
+      PaperBoy2Sheet1_42: -8993976547791652630
+      PaperBoy2Sheet1_43: 2397177505068257827
+      PaperBoy2Sheet1_44: 6561723786266914047
+      PaperBoy2Sheet1_45: -6764781389128722476
+      PaperBoy2Sheet1_46: -2678697962214113309
+      PaperBoy2Sheet1_47: -6289782057417548258
+      PaperBoy2Sheet1_48: -8887116158536008628
+      PaperBoy2Sheet1_49: 8269605687350284210
+      PaperBoy2Sheet1_5: -258590959229721089
+      PaperBoy2Sheet1_50: 2865454733906111169
+      PaperBoy2Sheet1_51: -4664952998854672269
+      PaperBoy2Sheet1_52: -6910085162648071373
+      PaperBoy2Sheet1_53: -421064989623443410
+      PaperBoy2Sheet1_54: -7435612318207750122
+      PaperBoy2Sheet1_55: 2275529328286640105
+      PaperBoy2Sheet1_56: -1277744405833578876
+      PaperBoy2Sheet1_57: -7434648871456503221
+      PaperBoy2Sheet1_58: 2986340710348142566
+      PaperBoy2Sheet1_59: -6714315595842528137
+      PaperBoy2Sheet1_6: -6159818919135782223
+      PaperBoy2Sheet1_60: 7456455605287082427
+      PaperBoy2Sheet1_61: 5419084046924698215
+      PaperBoy2Sheet1_62: -6275948812622693609
+      PaperBoy2Sheet1_63: -5876705561097043477
+      PaperBoy2Sheet1_64: -180614351127808918
+      PaperBoy2Sheet1_65: -1888511260779626525
+      PaperBoy2Sheet1_66: -237689301727213808
+      PaperBoy2Sheet1_67: -2013928099338380307
+      PaperBoy2Sheet1_68: -3416911540801785943
+      PaperBoy2Sheet1_69: 3939012676517449603
+      PaperBoy2Sheet1_7: -87293449571093802
+      PaperBoy2Sheet1_70: -496223281713047264
+      PaperBoy2Sheet1_71: 7184880701503436611
+      PaperBoy2Sheet1_72: -6895041990317872657
+      PaperBoy2Sheet1_73: 7434043736812003754
+      PaperBoy2Sheet1_74: -5536899872976832490
+      PaperBoy2Sheet1_75: -7974246632140534070
+      PaperBoy2Sheet1_76: -5538177153714731128
+      PaperBoy2Sheet1_77: -892846056866322190
+      PaperBoy2Sheet1_78: -443012021904103481
+      PaperBoy2Sheet1_79: 4336674672527035737
+      PaperBoy2Sheet1_8: -1741906894008861
+      PaperBoy2Sheet1_80: -6085393845110750972
+      PaperBoy2Sheet1_81: -4642379050797986294
+      PaperBoy2Sheet1_82: 7756605350461834145
+      PaperBoy2Sheet1_83: 6383108294692517009
+      PaperBoy2Sheet1_84: 5613659979212928884
+      PaperBoy2Sheet1_85: 2271630547328437360
+      PaperBoy2Sheet1_86: 1308822434637936750
+      PaperBoy2Sheet1_87: -3067927518526213739
+      PaperBoy2Sheet1_88: 9027676932708022047
+      PaperBoy2Sheet1_89: -5756739498325222224
+      PaperBoy2Sheet1_9: 3783972256414338094
+      PaperBoy2Sheet1_90: -7818380819477178682
+      PaperBoy2Sheet1_91: 2550315078528263214
+      PaperBoy2Sheet1_92: 7074002475187276426
+      PaperBoy2Sheet1_93: -5151016144206061606
+      PaperBoy2Sheet1_94: 6932956154004262321
+      PaperBoy2Sheet1_95: -7661167376560642792
+      PaperBoy2Sheet1_96: 9220196366533633280
+      PaperBoy2Sheet1_97: 5922444898063355089
+      PaperBoy2Sheet1_98: 4851985145057739989
+      PaperBoy2Sheet1_99: 3303326042222007670
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
