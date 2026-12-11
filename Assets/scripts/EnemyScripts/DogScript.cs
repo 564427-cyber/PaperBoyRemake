@@ -3,15 +3,12 @@ using static UnityEngine.GraphicsBuffer;
 
 public class DogScript : MonoBehaviour
 {
+    public Animator anim;
     public Transform target;
     public float withinRange;
     public float speed;
-    bool attackMode = false;
-
-    public Animator anim;
-
     private float delay;
-
+    bool attackMode = false;
     bool dogAsleep;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -23,16 +20,12 @@ public class DogScript : MonoBehaviour
         attackMode = false;
         anim.SetBool("isStandUp", false);
         anim.SetBool("isRun", false);
-
     }
 
     void Update()
     {
-
         //print( transform.position.y - target.transform.position.y );
-
         float pos =  transform.position.y - target.transform.position.y;
-
         if(pos < 3 && attackMode == false )
         {
             attackMode = true;
@@ -40,17 +33,12 @@ public class DogScript : MonoBehaviour
             delay = 1f;
             anim.SetBool("isStandUp", true);
         }
-
         if (attackMode == true && dogAsleep == false )
         {
-            print("Dog asleep no longer");
            // anim.SetBool("isStandUp", false);
-
             anim.SetBool("isRun", true);
-
             //get the distance between the player and enemy (this object)
             float dist = Vector3.Distance(target.position, transform.position);
-
             //check if it is within the range you set
             if (dist <= withinRange)
             {

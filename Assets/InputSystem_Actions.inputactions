@@ -104,6 +104,15 @@
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false
+                },
+                {
+                    "name": "New action",
+                    "type": "Value",
+                    "id": "f84a6252-b7b0-4a04-b257-8eac52249f8f",
+                    "expectedControlType": "Vector3",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
                 }
             ],
             "bindings": [
@@ -307,28 +316,6 @@
                 },
                 {
                     "name": "",
-                    "id": "05f6913d-c316-48b2-a6bb-e225f14c7960",
-                    "path": "<Mouse>/leftButton",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": ";Keyboard&Mouse",
-                    "action": "Attack",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "886e731e-7071-4ae4-95c0-e61739dad6fd",
-                    "path": "<Touchscreen>/primaryTouch/tap",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": ";Touch",
-                    "action": "Attack",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
                     "id": "ee3d0cd2-254e-47a7-a8cb-bc94d9658c54",
                     "path": "<Joystick>/trigger",
                     "interactions": "",
@@ -516,19 +503,8 @@
                 },
                 {
                     "name": "",
-                    "id": "39e6cc19-4f6c-4c27-9b16-391679d7a8b0",
-                    "path": "<Keyboard>/s",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": ";Keyboard&Mouse",
-                    "action": "Brake",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "06b784e4-d44d-4a51-8979-b0824cdbd15c",
-                    "path": "<Keyboard>/downArrow",
+                    "id": "e94f0ad3-ca76-49ef-ae9e-091a71030a18",
+                    "path": "<Gamepad>/buttonSouth",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -538,8 +514,8 @@
                 },
                 {
                     "name": "",
-                    "id": "d7700572-294f-4e25-8233-e2fe9b737e00",
-                    "path": "<Keyboard>/w",
+                    "id": "ce62411e-8481-4f18-844e-15c8d8fe2a0f",
+                    "path": "<Gamepad>/buttonNorth",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -549,12 +525,12 @@
                 },
                 {
                     "name": "",
-                    "id": "7d4a4ea8-0748-473a-9c2b-244ba6faa937",
-                    "path": "<Keyboard>/upArrow",
+                    "id": "b906eea3-0fc6-45fc-8fe9-ed459faecafa",
+                    "path": "",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "Faster",
+                    "action": "New action",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

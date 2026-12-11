@@ -6,6 +6,10 @@ TagManager:
   tags:
   - pothole
   - dog
+  - houses
+  - subscriberHouse
+  - nonSubscriberHouse
+  - car
   layers:
   - Default
   - TransparentFX

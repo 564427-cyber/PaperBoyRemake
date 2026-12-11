@@ -2,16 +2,55 @@ using UnityEngine;
 
 public class Projectile : MonoBehaviour
 {
-    public float speed = 4.5f;
+    public Rigidbody2D rb;
+    private float delay;
+    PlayerScript ps;
+    GameObject player;
+    private void Start()
+    {
+        rb = GetComponent<Rigidbody2D>();
+        player = GameObject.FindWithTag("Player");
+        ps = player.GetComponent<PlayerScript>();
+        delay = 0;
+    }
 
     private void Update()
     {
-        transform.position += -transform.right * Time.deltaTime * speed; 
+        CheckForLifeTime();
     }
 
-
-    private void OnCollisionEnter2D(Collision2D collision)
+    private void OnTriggerEnter2D(Collider2D collision)
     {
-        speed = 0f;
+        if (collision.gameObject.tag == "subscriberHouse")
+        {
+            Destroy(gameObject);
+            ps.playerPoints += 1;
+            print(ps.playerPoints + " points");
+        }
+
+        if (collision.gameObject.tag == "nonSubscriberHouse")
+        {
+            Destroy(gameObject);
+            ps.playerPoints -= 1;
+            print(ps.playerPoints + " points");
+        }
+    }
+
+    private void OnEnable()
+    {
+        delay = 4;
+    }
+
+    void CheckForLifeTime()
+    {
+        if(delay > 0)
+        {
+            delay -= Time.deltaTime;
+
+            if (delay < 0)
+            {
+                Destroy(gameObject);
+            }
+        }
     }
 }

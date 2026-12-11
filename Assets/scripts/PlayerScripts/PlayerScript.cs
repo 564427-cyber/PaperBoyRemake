@@ -7,29 +7,26 @@ public class PlayerScript : MonoBehaviour
 {
     private Rigidbody2D rb;
     private Animator anim;
+    public GameObject projectilePrefab;
     public Transform road;
-    
+    public Transform LaunchOffset;
     private InputAction moveAction;
     private InputAction brakeAction;
     private InputAction attackAction;
-
+    public AudioSource brakeSound;
+    public AudioSource throwSound;
     public float angleInDeg;
-
     public float moveSpeed;
     public float hSpeed = 2;
+    private float vel;
+    private float delay;
+    private float horizontalInput;
+    int bulletCap;
+    public int playerPoints;
     private bool speedUp;
     private bool slowDown;
-    private float vel;
-
-    private float delay;
-
     bool playerCrashed;
-
     Vector2 moveValue;
-
-    public GameObject projectilePrefab;
-    public Transform LaunchOffset;
-
 
     private void Awake()
     {
@@ -41,29 +38,28 @@ public class PlayerScript : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        Input.gyro.enabled = true;
         //set the actions, move, break and speed up
         moveAction = InputSystem.actions.FindAction("Move");
         brakeAction = InputSystem.actions.FindAction("Brake");
         attackAction = InputSystem.actions.FindAction("Attack");
-
         //set the velocity
         vel = .5f;
         //set the delay
         delay = 0;
-
         //set the crashed state to false
         playerCrashed = false;
+        bulletCap = 10;
+        playerPoints = 0;
     }
     void Update()
     {
-        
-        moveValue = moveAction.ReadValue<Vector2>();
+        horizontalInput = Input.acceleration.x * hSpeed;
 
-       
 
+        moveValue = new Vector2(Input.acceleration.x, 0f);
         //Methods called every frame
         CheckForCrash();
-
         float radians = angleInDeg * Mathf.Deg2Rad;
         Vector2 direction = road.up;
         rb.linearVelocity = direction * moveSpeed;
@@ -76,14 +72,12 @@ public class PlayerScript : MonoBehaviour
                 rb.linearVelocityX = rb.linearVelocityX + (moveValue.x * hSpeed);
                 rb.linearVelocityY = rb.linearVelocityY + (-moveValue.x * (hSpeed * 0.7f));
             }
-
             if (moveValue.x > 0)
             {
                 //move right
                 rb.linearVelocityX = rb.linearVelocityX + (moveValue.x * hSpeed);
                 rb.linearVelocityY = rb.linearVelocityY + (-moveValue.x * (hSpeed * 0.7f));
             }
-            
         }
         else
         {
@@ -91,11 +85,6 @@ public class PlayerScript : MonoBehaviour
             rb.linearVelocityX = 0;
             rb.linearVelocityY = 0;
         }
-
-        
-
-
-
         Animation();
     }
 
@@ -104,7 +93,6 @@ public class PlayerScript : MonoBehaviour
         if( delay > 0 )
         {
             delay -= Time.deltaTime;
-
             //once timer reaches 0, restart the scene
             if( delay < 0 )
             {
@@ -127,13 +115,10 @@ public class PlayerScript : MonoBehaviour
     {
         //get velocity
         Vector2 velocity = rb.linearVelocity;
-
         //convert velocity into an angle
         float angle = Mathf.Atan2(velocity.y, velocity.x) * Mathf.Rad2Deg;
-
         //prints the angle of velocity
         //print(angle);
-
         //set all animations to false
         anim.SetBool("isSlowLeft", false);
         anim.SetBool("isFastLeft", false);
@@ -143,7 +128,6 @@ public class PlayerScript : MonoBehaviour
         anim.SetBool("isRight", false);
         anim.SetBool("isForward", false);
         anim.SetBool("isThrow", false);
-
         if (angle < -10)
         {
             //set animation to right
@@ -160,12 +144,10 @@ public class PlayerScript : MonoBehaviour
             anim.SetBool("isForward", true);
         }
         //sets the moveValue variable again as its in a different method
-
         if (moveValue.y > 0)
         {
             //speeds up the player
             rb.linearVelocity = rb.linearVelocity * 1.75f;
-
             //sets the players animation to a faster riding animation
             anim.SetBool("isFastForward", true);
         }
@@ -173,7 +155,6 @@ public class PlayerScript : MonoBehaviour
         {
             //slows down the player "brake"
             rb.linearVelocity = rb.linearVelocity * 0.5f;
-
             //Sets the players animation to a breaking animation
             anim.SetBool("isBrake", true);
         }
@@ -183,7 +164,6 @@ public class PlayerScript : MonoBehaviour
             anim.SetBool("isBrake", false);
             anim.SetBool("isFastForward", false);
         }
-
         //faster right
         if(moveValue.y >0 && angle < -10)
         {
@@ -194,7 +174,6 @@ public class PlayerScript : MonoBehaviour
         {
             anim.SetBool("isFastLeft", true);
         }
-
         //slower right 
         if (moveValue.y <0 && angle < -10)
         {
@@ -205,34 +184,32 @@ public class PlayerScript : MonoBehaviour
         {
             anim.SetBool("isSlowLeft", true);
         }
-
-        if (attackAction.WasPressedThisFrame())
+        if(bulletCap > 0)
         {
-
-
-            GameObject clone;
-            clone = Instantiate(projectilePrefab, transform.position, transform.rotation);
-
-            Rigidbody2D rb2d = clone.GetComponent<Rigidbody2D>();
-            rb2d.linearVelocity = new Vector2(-5, 90);
-
-            rb2d.transform.position = new Vector3(transform.position.x, transform.position.y + 1, transform.position.z);
-
-            anim.SetBool("isThrow", true);
+            if (attackAction.WasPressedThisFrame())
+            {
+                GameObject clone;
+                clone = Instantiate(projectilePrefab, transform.position, transform.rotation);
+                Rigidbody2D rb2d = clone.GetComponent<Rigidbody2D>();
+                rb2d.linearVelocity = new Vector2(-5, 7.5f);
+                rb2d.transform.position = new Vector3(transform.position.x, transform.position.y + 1, transform.position.z);
+                anim.SetBool("isThrow", true);
+                bulletCap -= 1;
+                print(bulletCap);
+            }
         }
-
+        else
+        {
+        }
     }
 
     private void Crash()
     {
         //set to true which stops movement entirely
         playerCrashed = true;
-
         //play crash animation
         anim.SetBool("isCrash", true);
-
         //set timer for scene loading
         delay = 2.5f;
     }
-
 }
