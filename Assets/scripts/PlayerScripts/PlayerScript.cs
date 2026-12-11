@@ -157,6 +157,8 @@ public class PlayerScript : MonoBehaviour
             rb.linearVelocity = rb.linearVelocity * 0.5f;
             //Sets the players animation to a breaking animation
             anim.SetBool("isBrake", true);
+
+            brakeSound.Play();
         }
         else
         {
@@ -196,6 +198,8 @@ public class PlayerScript : MonoBehaviour
                 anim.SetBool("isThrow", true);
                 bulletCap -= 1;
                 print(bulletCap);
+
+                throwSound.Play();
             }
         }
         else

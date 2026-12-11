@@ -11,6 +11,8 @@ public class CarScript : MonoBehaviour
     bool driveMode = false;
     bool carInactive;
 
+    AudioSource carEngineSound;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -36,6 +38,8 @@ public class CarScript : MonoBehaviour
 
             if(dist <= withinRange)
             {
+
+                carEngineSound.Play();
                 float step = speed * Time.deltaTime;
                 transform.position = Vector3.MoveTowards(transform.position, driveTarget.transform.position, step);
             }
