@@ -10,7 +10,6 @@ public class DogScript : MonoBehaviour
     private float delay;
     bool attackMode = false;
     bool dogAsleep;
-
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -35,7 +34,7 @@ public class DogScript : MonoBehaviour
         }
         if (attackMode == true && dogAsleep == false )
         {
-           // anim.SetBool("isStandUp", false);
+            // anim.SetBool("isStandUp", false);
             anim.SetBool("isRun", true);
             //get the distance between the player and enemy (this object)
             float dist = Vector3.Distance(target.position, transform.position);
@@ -47,7 +46,6 @@ public class DogScript : MonoBehaviour
                 transform.position = Vector3.MoveTowards(transform.position, target.transform.position, step);
             }
         }
-
         if (dogAsleep && attackMode==true)
         {
             delay -= Time.deltaTime;

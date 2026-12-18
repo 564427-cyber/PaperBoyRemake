@@ -104,15 +104,6 @@
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false
-                },
-                {
-                    "name": "New action",
-                    "type": "Value",
-                    "id": "f84a6252-b7b0-4a04-b257-8eac52249f8f",
-                    "expectedControlType": "Vector3",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": true
                 }
             ],
             "bindings": [
@@ -514,6 +505,17 @@
                 },
                 {
                     "name": "",
+                    "id": "2418028a-2c7e-413d-a6c8-8615a2d97e77",
+                    "path": "<Keyboard>/s",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Brake",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
                     "id": "ce62411e-8481-4f18-844e-15c8d8fe2a0f",
                     "path": "<Gamepad>/buttonNorth",
                     "interactions": "",
@@ -525,12 +527,12 @@
                 },
                 {
                     "name": "",
-                    "id": "b906eea3-0fc6-45fc-8fe9-ed459faecafa",
-                    "path": "",
+                    "id": "0094cfcd-8575-400f-bff3-50e26b6e7648",
+                    "path": "<Keyboard>/w",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "New action",
+                    "action": "Faster",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

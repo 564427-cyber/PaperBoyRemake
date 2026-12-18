@@ -13,20 +13,18 @@ public class PlayerScript : MonoBehaviour
     private InputAction moveAction;
     private InputAction brakeAction;
     private InputAction attackAction;
-    public AudioSource brakeSound;
-    public AudioSource throwSound;
     public float angleInDeg;
     public float moveSpeed;
     public float hSpeed = 2;
     private float vel;
     private float delay;
     private float horizontalInput;
-    int bulletCap;
+    private int bulletCap;
     public int playerPoints;
     private bool speedUp;
     private bool slowDown;
     bool playerCrashed;
-    Vector2 moveValue;
+    private Vector2 moveValue;
 
     private void Awake()
     {
@@ -55,15 +53,12 @@ public class PlayerScript : MonoBehaviour
     void Update()
     {
         horizontalInput = Input.acceleration.x * hSpeed;
-
-
         moveValue = new Vector2(Input.acceleration.x, 0f);
         //Methods called every frame
         CheckForCrash();
         float radians = angleInDeg * Mathf.Deg2Rad;
         Vector2 direction = road.up;
         rb.linearVelocity = direction * moveSpeed;
-
         if (playerCrashed == false)
         {
             if (moveValue.x < 0)
@@ -108,6 +103,7 @@ public class PlayerScript : MonoBehaviour
         {
             Crash();
             Debug.Log("Player has crashed " + "Restarting the level");
+            AudioManager.Instance.Play(AudioManager.SoundType.Crash);
         }
     }
 
@@ -158,7 +154,7 @@ public class PlayerScript : MonoBehaviour
             //Sets the players animation to a breaking animation
             anim.SetBool("isBrake", true);
 
-            brakeSound.Play();
+            AudioManager.Instance.Play(AudioManager.SoundType.Brake);
         }
         else
         {
@@ -198,15 +194,10 @@ public class PlayerScript : MonoBehaviour
                 anim.SetBool("isThrow", true);
                 bulletCap -= 1;
                 print(bulletCap);
-
-                throwSound.Play();
+                AudioManager.Instance.Play(AudioManager.SoundType.Throw);
             }
         }
-        else
-        {
-        }
     }
-
     private void Crash()
     {
         //set to true which stops movement entirely

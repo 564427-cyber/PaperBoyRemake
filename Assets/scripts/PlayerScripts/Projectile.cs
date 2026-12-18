@@ -4,8 +4,8 @@ public class Projectile : MonoBehaviour
 {
     public Rigidbody2D rb;
     private float delay;
-    PlayerScript ps;
-    GameObject player;
+    private PlayerScript ps;
+    private GameObject player;
     private void Start()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -26,6 +26,7 @@ public class Projectile : MonoBehaviour
             Destroy(gameObject);
             ps.playerPoints += 1;
             print(ps.playerPoints + " points");
+            AudioManager.Instance.Play(AudioManager.SoundType.DoorBell);
         }
 
         if (collision.gameObject.tag == "nonSubscriberHouse")
@@ -33,6 +34,7 @@ public class Projectile : MonoBehaviour
             Destroy(gameObject);
             ps.playerPoints -= 1;
             print(ps.playerPoints + " points");
+            AudioManager.Instance.Play(AudioManager.SoundType.Glass);
         }
     }
 

@@ -2,23 +2,19 @@ using UnityEngine;
 
 public class CarScript : MonoBehaviour
 {
-
     public Transform target;
     public Transform driveTarget;
     private float delay;
     public float speed;
     public float withinRange;
-    bool driveMode = false;
-    bool carInactive;
-
+    private bool driveMode = false;
+    private bool carInactive;
     AudioSource carEngineSound;
-
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         delay = 1f;
     }
-
     // Update is called once per frame
     void Update()
     {
@@ -33,13 +29,9 @@ public class CarScript : MonoBehaviour
         if(driveMode == true && carInactive == false)
         {
             //play engine sound
-
             float dist = Vector3.Distance(target.position, transform.position);
-
             if(dist <= withinRange)
             {
-
-                carEngineSound.Play();
                 float step = speed * Time.deltaTime;
                 transform.position = Vector3.MoveTowards(transform.position, driveTarget.transform.position, step);
             }

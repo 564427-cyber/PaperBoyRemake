@@ -10,8 +10,7 @@ public class HouseRandomizer : MonoBehaviour
     public GameObject[] houses;
     public int subscribers;
     public int nonSubscribers;
-    int listSize;
-
+    private int listSize;
 
     private void Start()
     {
